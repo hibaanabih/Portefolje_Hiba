@@ -1,46 +1,33 @@
-# Hiba Leena Nabih- Portfolio
+# Portefølje – Hiba Leena Nabih
 
-IT-student ved OsloMet, Lærer IT1 VGS & Service Operations Engineer hos Tet Digital
+Min personlige portefølje med prosjekter, erfaring og utdanning. Jeg er masterstudent i programmering og systemarkitektur ved Universitetet i Oslo og Operations Engineer hos Tet Digital.
 
-## Om prosjektet
+**[Se porteføljen](https://hibaanabih.github.io/Portefolje_Hiba/)**
 
-Dette er min personlige portefølje hvor jeg presenterer min bakgrunn, erfaringer og prosjekter. Porteføljen er bygget for å gi et innblikk i hvem jeg er som utvikler, fra kode og arkitektur til drift og automatisering.
+## Innhold
 
-### Mål med porteføljen:
+- Profil og teknologier
+- Arbeidserfaring som tidslinje
+- Prosjekter som kan filtreres etter kategori
+- Utdanning, verv og kontaktinformasjon
+- CV som kan lastes ned
 
-- Presentere mine tekniske ferdigheter og erfaringer
-- Vise frem prosjekter jeg har jobbet med
-- Gi et innblikk i min utdanning og læringsassistent-erfaringer
-- Være en inngang for rekrutterere og samarbeidspartnere
+## Teknologi
 
----
-
-## Teknologier brukt:
-
-HTML5 · CSS3 · JavaScript · Google Fonts · GitHub Pages
+Siden er laget med HTML, CSS og JavaScript uten rammeverk, og publiseres med GitHub Pages. Den bruker skrifttypen Inter fra Google Fonts og ikoner fra Font Awesome.
 
 
+## Prosjektstruktur
 
-## Prosjektstruktur:
+```text
+Portefolje_Hiba/
+├── index.html
+├── files/
+│   └── Cv_Hiba_L.pdf
+├── images/
+│   └── CV_Bilde_Hiba.jpg
+├── script/
+│   └── scripts.js
+└── style/
+    └── styles.css
 ```
-portefolje/
-│   index.html
-│
-├───.vscode/
-│       launch.json
-│
-├───files/
-│       Hiba_CV.pdf
-│
-├───images/
-│       Hiba.jpg
-│
-├───script/
-│       scripts.js
-│
-└───style/
-        styles.css
-```
-
-
-
